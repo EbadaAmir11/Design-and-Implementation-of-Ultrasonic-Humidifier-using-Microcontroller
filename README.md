@@ -60,10 +60,13 @@ humidifier/
 │   └── humidifier.pdsprj
 │
 ├── Schematic/
-│   └── schematic.png
+│   └── schematic.jpg
 │
-└── Images/
-    └── simulation.png
+└── Simulation /
+    └── ckt_initializing.jpg
+    └── ckt_running_fan_ON.jpg
+    └── ckt_running_humidifier_ON.jpg
+
 ```
 
 ## ⚙️ How It Works
