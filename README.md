@@ -63,9 +63,14 @@ humidifier/
 │   └── schematic.jpg
 │
 └── Simulation /
-    └── ckt_initializing.jpg
-    └── ckt_running_fan_ON.jpg
-    └── ckt_running_humidifier_ON.jpg
+│   └── ckt_initializing.jpg
+│   └── ckt_running_fan_ON.jpg
+│   └── ckt_running_humidifier_ON.jpg
+│
+├── 3D-Chassis-Design/
+    └── Chassis side 1
+    └── Chassis side 2
+    └── Chassis side 3
 
 ```
 
