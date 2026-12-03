@@ -22,6 +22,7 @@ The complete circuit was designed and tested using **Proteus simulation software
 * 🔌 Electronic circuit simulation in Proteus
 * 💻 Arduino C/C++ source code
 * 🧪 Simulation and testing before hardware implementation
+* Complete chassis 3D design made in SketchUp. 
 
 ## 🛠️ Components Used
 
@@ -40,9 +41,10 @@ The project uses the following components:
 
 ## 💻 Software Used
 
-* **Arduino IDE** – for writing and compiling the Arduino program
-* **Proteus** – for circuit design and simulation
-* **GitHub** – for storing and documenting the project
+* Arduino IDE – for writing and compiling the Arduino program
+* Proteus – for circuit design and simulation
+* Sketchup for 3D designing of Humidifier
+* GitHub – for storing and documenting the project
 
 ## 📂 Repository Structure
 
@@ -137,15 +139,11 @@ Screenshots of the circuit, simulation are included in the repository.
 
 Possible improvements for future versions include:
 
-* Add an LCD/OLED display
-* Add adjustable humidity settings
 * Add buttons for user control
 * Improve fan speed control
 * Add a water-level sensor
 * Add an automatic safety shutoff
 * Design and manufacture the physical PCB
-* Build and test the circuit using real hardware
-* Add a proper enclosure for the humidifier
 
 ## ⚠️ Disclaimer
 
